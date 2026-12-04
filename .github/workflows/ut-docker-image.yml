@@ -3,8 +3,8 @@ name: Build and Execute UT Runner
 on:
   push:
     branches: [ "main" ]
-  # pull_request:
-  #   branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
   workflow_dispatch:   # Added trigger event for manual dispatch
 
 jobs:
